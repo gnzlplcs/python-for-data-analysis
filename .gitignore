@@ -1,0 +1,21 @@
+﻿# Entornos y caché de Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.conda/
+
+# Checkpoints de Jupyter y VS Code
+.ipynb_checkpoints/
+.vscode/
+
+# Datasets pesados y archivos temporales de Excel
+data/raw/*.csv
+data/raw/*.xlsx
+data/raw/*.xlsb
+data/raw/*.parquet
+~$*.xlsx
+
+# Archivos del sistema
+.DS_Store
+Thumbs.db
